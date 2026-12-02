@@ -1,5 +1,12 @@
 # Classificação de Inadimplência com kNN
 
+#Integrantes
+Geraldo Camargo Costa Maia Junior - gccmj@cin.ufpe.br
+Lucas de Assis Silva - las11@cin.ufpe.br
+Kauan Gabriel de Oliveira - kgo@cin.ufpe.br
+Matheus Miranda Borges dos Santos - mmbs2@cin.ufpe.br
+Guilherme Ricardo de Lemos - grl2@cin.ufpe.br1
+
 ## 1. Identificação do projeto
 
 - **Instituição:** Universidade Federal de Pernambuco (UFPE)
