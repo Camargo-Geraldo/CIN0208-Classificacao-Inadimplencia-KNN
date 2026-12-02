@@ -99,6 +99,8 @@ Embora tenha ocorrido uma redução da acurácia global, observou-se uma melhora
 | `Classificação de inadimplência com kNN.pptx` | Apresentação do projeto |
 | `Projeto-CIN0208-26.2 (1).pdf` | Enunciado do projeto |
 | `README.md` | Documentação e instruções de reprodução |
+| `requirements.txt` | Dependências Python |
+| `.gitignore` | Exclusão de arquivos temporários |
 
 ## 8. Tecnologias utilizadas
 
@@ -124,7 +126,7 @@ cd CIN0208-Classificacao-Inadimplencia-KNN
 ### 9.2. Instalar as dependências
 
 ```bash
-python -m pip install pandas numpy scikit-learn imbalanced-learn jupyterlab
+python -m pip install -r requirements.txt
 ```
 
 ### 9.3. Iniciar o JupyterLab
