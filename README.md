@@ -1,11 +1,12 @@
 # Classificação de Inadimplência com kNN
 
-#Integrantes
-Geraldo Camargo Costa Maia Junior - gccmj@cin.ufpe.br
-Lucas de Assis Silva - las11@cin.ufpe.br
-Kauan Gabriel de Oliveira - kgo@cin.ufpe.br
-Matheus Miranda Borges dos Santos - mmbs2@cin.ufpe.br
-Guilherme Ricardo de Lemos - grl2@cin.ufpe.br1
+## Integrantes
+
+- Geraldo Camargo Costa Maia Junior - gccmj@cin.ufpe.br
+- Lucas de Assis Silva - las11@cin.ufpe.br
+- Kauan Gabriel de Oliveira - kgo@cin.ufpe.br
+- Matheus Miranda Borges dos Santos - mmbs2@cin.ufpe.br
+- Guilherme Ricardo de Lemos - grl2@cin.ufpe.br
 
 ## 1. Identificação do projeto
 
@@ -105,6 +106,7 @@ Embora tenha ocorrido uma redução da acurácia global, observou-se uma melhora
 | `Relatorio_Tratamento_Modelagem_CIN0208.docx` | Relatório de tratamento e modelagem |
 | `Classificação de inadimplência com kNN.pptx` | Apresentação do projeto |
 | `Projeto-CIN0208-26.2 (1).pdf` | Enunciado do projeto |
+| `Relatório Consolidado final.pdf` | Relatório final consolidado do projeto |
 | `README.md` | Documentação e instruções de reprodução |
 | `requirements.txt` | Dependências Python |
 | `.gitignore` | Exclusão de arquivos temporários |
