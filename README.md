@@ -1,4 +1,3 @@
-# CIN0208-Classificacao-Inadimplencia-KNN
 # Classificação de Inadimplência com kNN
 
 ## 1. Identificação do projeto
@@ -122,4 +121,48 @@ git clone https://github.com/Camargo-Geraldo/CIN0208-Classificacao-Inadimplencia
 cd CIN0208-Classificacao-Inadimplencia-KNN
 ```
 
-###
+### 9.2. Instalar as dependências
+
+```bash
+python -m pip install pandas numpy scikit-learn imbalanced-learn jupyterlab
+```
+
+### 9.3. Iniciar o JupyterLab
+
+```bash
+python -m jupyter lab
+```
+
+### 9.4. Configurar os caminhos
+
+Nos dois notebooks, substitua o caminho original do Databricks por:
+
+```python
+caminho = "dados_credito.csv"
+```
+
+No notebook 02, altere também a pasta de exportação:
+
+```python
+from pathlib import Path
+pasta = Path(".")
+```
+
+### 9.5. Executar os experimentos
+
+Execute os notebooks 01 e 02, nessa ordem, com todas as células em sequência. A instalação de imbalanced-learn pode ser dispensada se já estiver instalada. A grade pode demorar conforme os recursos disponíveis.
+
+O notebook 02 exporta os arquivos resultados_grade_knn_20000.csv e resultados_grade_knn_20000_por_fold.csv.
+
+As versões originais das dependências não foram integralmente registradas. A reprodução local não foi reexecutada.
+
+## 10. Limitações
+
+- Desbalanceamento da variável-alvo.
+- Baixa precisão positiva, apesar da melhora na sensibilidade.
+- EDA sobre a base completa antes da separação do teste.
+- Ausência de validação externa ou temporal.
+
+## 11. Conclusão
+
+Os resultados evidenciam a importância do pré-processamento, do balanceamento e da escolha de métricas adequadas na classificação de inadimplência com kNN.
